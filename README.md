@@ -1,6 +1,6 @@
 # 林煜轩 · 作品与研究
 
-Published website: **https://awelynx.github.io/**
+Published website: **https://linynx.github.io/**
 
 A custom Astro static site. Pages are rendered to HTML at build time; a Remotion film (one React island) is the home hero, and small native JavaScript modules handle search, the mobile menu, reading controls and the gallery. Mermaid is loaded only on pages with diagrams.
 
@@ -56,6 +56,8 @@ npm run qa:a11y
 - `content/notes/`: curated cross-source notes, including the consolidated Go Web resource index.
 - `content/curation.json` and `content/supplements.json`: canonical merge decisions and unique references retained across future Obsidian syncs.
 - `content/asset-merges.json`: exact-byte media consolidation provenance.
+- `content/reserve/`: unpublished reserve material — the eight old-CV projects not on the current site (images live in `archive/source/cv/images/`). Not read by the build.
+- `archive/source/`: verbatim source snapshots of retired sites, not read by the build — `hugo/` (myBlog), `cv/` (linynx/CV at `7a363a5` plus its uncommitted awelynx link updates; the borrowed Jon Barron template media and the portraits are omitted), `studio/` (yuxuan-studio design draft).
 - `docs/inventory/`: human-readable asset plan, canonical entries and a snapshot of 40 public repositories.
 - `blog/`: authored article sources. Explicit drafts are excluded. Previously published articles whose current Markdown is mostly commented out use the preserved original HTML so their reading pages remain complete.
 - `plog/`: original photography and captions, preserved as source material.
@@ -76,7 +78,7 @@ The optional second directory is an asset-only fallback. The importer never modi
 
 ## Publication and retired sites
 
-One repository: `awelynx/awelynx.github.io`. Maintained source: **`codex/root-site`**. Generated GitHub Pages output: **`master`**.
+One repository: `linynx/linynx.github.io`. Maintained source: **`codex/root-site`**. Generated GitHub Pages output: **`master`**.
 
 ```sh
 git push origin codex/root-site

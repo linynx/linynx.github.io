@@ -1,7 +1,7 @@
 import { defineConfig } from "astro/config";
 import react from "@astrojs/react";
 export default defineConfig({
-  site: "https://awelynx.github.io",
+  site: "https://linynx.github.io",
   output: "static",
   outDir: "./build",
   publicDir: "./static",
