@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /Doc/
 Disallow: /CV/
-Sitemap: https://awelynx.github.io/sitemap.xml
+Sitemap: https://linynx.github.io/sitemap.xml
